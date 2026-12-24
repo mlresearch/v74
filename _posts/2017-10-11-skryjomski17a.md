@@ -40,6 +40,7 @@ editor:
   family: Luís Torgo
 - given: Nuno
   family: Moniz
+bibtex_author: Skryjomski, Przemys{\l}aw and Krawczyk, Bartosz
 author:
 - given: Przemysław
   family: Skryjomski

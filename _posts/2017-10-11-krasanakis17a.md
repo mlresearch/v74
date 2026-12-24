@@ -39,6 +39,7 @@ editor:
   family: Luís Torgo
 - given: Nuno
   family: Moniz
+bibtex_author: Krasanakis, Emmanouil and Spyromitros-Xioufis, Eleftherios and Papadopoulos, Symeon and Kompatsiaris, Yiannis
 author:
 - given: Emmanouil
   family: Krasanakis

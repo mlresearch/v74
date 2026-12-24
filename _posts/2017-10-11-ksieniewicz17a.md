@@ -35,6 +35,7 @@ editor:
   family: Luís Torgo
 - given: Nuno
   family: Moniz
+bibtex_author: Ksieniewicz, Pawe{\l} and Wo{\'{z}}niak, Micha{\l}
 author:
 - given: Paweł
   family: Ksieniewicz
